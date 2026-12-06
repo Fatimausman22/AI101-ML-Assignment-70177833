@@ -1,0 +1,26 @@
+# Python & environments
+.venv/
+.tools/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Raw datasets & large model weights (>50 MB)
+**/data/*.csv
+**/data/*.zip
+**/data/*.txt
+**/data/*.parquet
+*.pt
+*.pth
+*.h5
+*.pkl
+*.joblib
+*.bin
+
+# Local build/helper scripts & intermediate JSON
+build_*.py
+generate_*.py
+make_colab_runners.py
+render_report.py
+repo_config.json
+**/*_results.json
